@@ -13,7 +13,7 @@
 
 <p align="center">
   <img src="VittoMati.jpeg" width="45%">
-  <img src="VittoMart.jpeg" width="45%">
+  <img src="VittoMarta.jpeg" width="45%">
 </p>
 
 ## 👩‍💻 Development team
